@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+chromadb
+sentence-transformers
+crewai
+groq
+tavily-python
+pypdf
+langchain-google-genai
+google-generativeai
+
+python-dotenv
+langchain-groq
